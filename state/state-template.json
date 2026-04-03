@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "project": {
+    "name": "",
+    "created_at": "",
+    "updated_at": ""
+  },
+  "progress": {
+    "current_step": 1,
+    "current_step_name": "提取核心",
+    "completed_steps": [],
+    "status": "in_progress"
+  },
+  "files": {
+    "core": "",
+    "expansions": [],
+    "outline": "",
+    "outline_v2": "",
+    "chapters": "",
+    "manuscript": []
+  },
+  "checkpoints": [],
+  "notes": {
+    "user_preferences": {},
+    "key_decisions": [],
+    "open_questions": []
+  }
+}
